@@ -20,7 +20,7 @@
 | 營隊 | 網址 | Repo |
 |---|---|---|
 | 清華大學足球冬令營 2027 | https://nthu-football.stayyounglab.com | [football-camp](https://github.com/Ryan1109-d/football-camp) |
-| 台灣大學羽球冬令營 2027 | https://ntu-badminton.stayyounglab.com | [badminton-camp](https://github.com/Ryan1109-d/badminton-camp) |
+| 台北羽球冬令營 2027 | https://ntu-badminton.stayyounglab.com | [badminton-camp](https://github.com/Ryan1109-d/badminton-camp) |
 | 清華大學羽球夏令營 2026 | https://nthu-badminton.stayyounglab.com | [summarcamp](https://github.com/Ryan1109-d/summarcamp) |
 
 夏令營（summarcamp）維持**獨立品牌**：主辦單位掛「清華大學羽球校隊」，只在左上角放 Stay Young 標誌連回主站。
