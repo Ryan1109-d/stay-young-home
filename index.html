@@ -284,7 +284,7 @@ footer{background:#092b52;padding:2.1rem 1.75rem;display:flex;justify-content:sp
   footer{flex-direction:column;text-align:center}
   .fi2{text-align:center}
 }
-/* 頂部早鳥橫幅：早鳥截止後由 JS 自動移除，避免宣告已失效的優惠 */
+/* 頂部優惠橫幅：只放當下還有效的優惠，不要寫會過期的日期（2026-12-08 早鳥已截止） */
 .promo-bar{display:flex;align-items:center;justify-content:center;gap:.55rem;flex-wrap:wrap;background:linear-gradient(90deg,#f0930f 0%,#f7b955 100%);color:#1c2733;font-size:13px;padding:.62rem 1.2rem;text-decoration:none;text-align:center;line-height:1.65;font-weight:500}
 .promo-bar b{font-weight:900;letter-spacing:.03em}
 .pb-dot{width:7px;height:7px;border-radius:50%;background:#a33c2c;flex-shrink:0;animation:pbPulse 1.8s ease-in-out infinite}
@@ -297,7 +297,7 @@ footer{background:#092b52;padding:2.1rem 1.75rem;display:flex;justify-content:sp
 <body>
 <noscript><img height="1" width="1" style="display:none" alt=""
  src="https://www.facebook.com/tr?id=2556852811454390&amp;ev=PageView&amp;noscript=1"></noscript>
-<a class="promo-bar" href="#about"><span class="pb-dot"></span><b>冬令營早鳥優惠中</b>　各營隊截止日不同，最晚至 11/29　·　推薦朋友，雙方各折 $500<span class="pb-go">看優惠說明 →</span></a>
+<a class="promo-bar" href="#about"><span class="pb-dot"></span><b>冬令營報名中</b>　推薦朋友，雙方各折 $500　·　團報、校內教職員、特約企業另有優惠<span class="pb-go">看優惠說明 →</span></a>
 
 <nav class="nav">
   <a class="nav-logo" href="#top"><img src="images/logo-mark.png" alt="Stay Young">Stay Young <span>營隊報名平台</span></a>
@@ -457,12 +457,12 @@ footer{background:#092b52;padding:2.1rem 1.75rem;display:flex;justify-content:sp
 
     <div class="reveal" style="margin-top:2.6rem">
       <div class="sub-head">兩種優惠，可以疊加</div>
-      <p class="ss">早鳥與推薦人為兩項各自獨立的折扣，同時符合者可併用。</p>
+      <p class="ss">優惠身份與推薦人為兩項各自獨立的折扣，同時符合者可併用。</p>
     </div>
     <div class="fgrid">
       <div class="fc reveal">
-        <div class="ft">早鳥優惠</div>
-        <div class="fd">於各營隊的早鳥期限內完成報名者，不限身份自動適用，折抵 <b>NT$500</b>。期限各營隊不同：<b>清大足球 2026/11/22（含）前</b>、<b>台北羽球 2026/11/29（含）前</b>，清大羽球沒有早鳥優惠。與「團報 5 人」「校內教職員」「特約合作企業員工」同屬優惠身份，<b>擇一適用</b>，彼此不可併用。</div>
+        <div class="ft">優惠身份</div>
+        <div class="fd">符合「<b>團報 5 人</b>」「<b>校內教職員</b>」「<b>特約合作企業員工</b>」其中一項者，折抵 <b>NT$500</b>。三者<b>擇一適用</b>，彼此不可併用。<br><span style="opacity:.72">※ 早鳥優惠已於各營隊期限截止（清大足球 11/22、台北羽球 11/29），不再受理。</span></div>
       </div>
       <div class="fc reveal d1">
         <div class="ft">推薦人制度</div>
@@ -533,15 +533,6 @@ const io = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
 <script>
-// 早鳥截止後自動移除頂部橫幅（僅影響顯示；實際收費由後端依報名時間判定）
-(function(){
-  // 取各營隊中最晚的早鳥截止日（目前為台北羽球 11/29）；足球是 11/22，各自的頁面會各自判定
-  var end = new Date('2026-11-29T23:59:59+08:00');
-  if (new Date() > end) {
-    var b = document.querySelector('.promo-bar');
-    if (b) b.parentNode.removeChild(b);
-  }
-})();
 </script>
 </body>
 </html>
